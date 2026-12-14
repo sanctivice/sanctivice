@@ -8,6 +8,7 @@
   <i>you become responsible, forever, for what you have tamed.</i><br>
   </p>
 <table align="center" border="0"><tr><td valign="top" align="center"><strong>pronouns</strong><br>she/her · 20 · aro-pan<br>pt/eng/esp<br>cos / oc / match · c+h</td><td valign="top" align="center"><strong>dni/sfi</strong><br>dni minors · dni gooners<br>basic dni<br>sfi if you're fine with dark humor, irony and religious imagery</td></tr></table>
+<p align="center"><img width="780" src="https://github.com/user-attachments/assets/5411125a-1122-4033-afab-8075d1a159ae" alt="" /></p>
 
 <p align="center">
   <sub>
