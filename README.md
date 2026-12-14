@@ -18,5 +18,7 @@
   </sub>
 </p>
 
+<p align="center"><img width="640" src="https://github.com/user-attachments/assets/745d3517-8cb5-4c4c-936e-1271ce1545db" alt="limerence · khaos" /></p>
+
 https://github.com/user-attachments/assets/c1691762-b3fc-45b1-bd17-fc8ad64aa641
 
