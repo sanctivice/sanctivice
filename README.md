@@ -21,4 +21,4 @@
 </p>
 
 <table align="center"><tr><td align="center" valign="middle"><img width="260" src="https://github.com/user-attachments/assets/aea36dba-515e-4904-8c31-f90c646714b3" alt="" /></td><td align="center" valign="middle"><img height="22" src="https://github.com/user-attachments/assets/fc13e3cf-ba2d-410d-9131-4ef90b52244c" alt="my hb" /><br><i>my hb and hg</i><br>b, g, c, t, c, g, g, l, g, n, k, s, r 𖹭</td></tr></table>
-<p align="center"><img width="780" src="https://github.com/user-attachments/assets/4a12ee9b-66a3-4aaa-b958-825b1e2c2432" alt="" /><br><img width="780" src="https://github.com/user-attachments/assets/7947b52b-6b58-4a9d-a3ee-6d751fa3c404" alt="" /></p>
+<p align="center"><img width="560" src="https://github.com/user-attachments/assets/9239ffb6-70c8-45e0-a7d0-11efdd60cd0a" alt="" /><br><img width="780" src="https://github.com/user-attachments/assets/7947b52b-6b58-4a9d-a3ee-6d751fa3c404" alt="" /></p>
