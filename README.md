@@ -19,3 +19,8 @@
     <a href="https://instagram.com/sanctivices"><strong>instagram</strong></a>
   </sub>
 </p>
+
+<p align="center"><img height="22" src="https://github.com/user-attachments/assets/fc13e3cf-ba2d-410d-9131-4ef90b52244c" alt="my hb" /></p>
+<p align="center">b, g, c, t, c, g, g, l, g, n, k, s, r 𖹭</p>
+<p align="center"><img width="420" src="https://github.com/user-attachments/assets/cb85423a-75ca-4cdb-b0bd-832336fdf325" alt="" /></p>
+<p align="center"><img width="780" src="https://github.com/user-attachments/assets/977fed4a-5698-4c52-88c0-70dd6fee2fbb" alt="" /><br><img width="780" src="https://github.com/user-attachments/assets/7947b52b-6b58-4a9d-a3ee-6d751fa3c404" alt="" /></p>
