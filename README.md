@@ -6,11 +6,10 @@
 
 <p align="center">
   <i>you become responsible, forever, for what you have tamed.</i><br>
-  <sub>sant · she/her · 20 · pt/eng/esp</sub>
-</p>
+  </p>
+<table align="center" border="0"><tr><td valign="top" align="center"><strong>pronouns</strong><br>she/her · 20 · aro-pan<br>pt/eng/esp<br>cos / oc / match · c+h</td><td valign="top" align="center"><strong>dni/sfi</strong><br>dni minors · dni gooners<br>basic dni<br>sfi if you're fine with dark humor, irony and religious imagery</td></tr></table>
 
 <p align="center">
-  <sub>cos / oc / match · c+h</sub><br>
   <sub>
     <a href="https://rentry.co/sancty"><strong>rentry</strong></a> ·
     <a href="https://discord.com/users/1471042459470401536"><strong>discord</strong></a> ·
