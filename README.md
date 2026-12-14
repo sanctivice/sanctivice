@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="340" src="COLE_AQUI_O_LINK_DA_FOTO" alt="foto" />
+  <img width="420" src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/76a7bc39-b4d4-49c2-99ea-8c39f3912d96.png" alt="sant" />
 </p>
 
 <p align="center">
