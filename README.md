@@ -10,7 +10,7 @@
 <p align="center">
   <i>you become responsible, forever, for what you have tamed.</i><br>
   </p>
-<table align="center" border="0"><tr><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/e2d3b7b1-37b4-4b01-9233-26ba37c37364" alt="abt me" /><br>she/her · 20 · aro-pan<br>pt/eng/esp<br>cos / oc / match · c+h</td><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/30488091-76fa-486b-8e90-e47b23740be7" alt="dni/sfi" /><br>dni minors · dni gooners<br>basic dni<br>sfi if you're fine with dark humor, irony and religious imagery</td></tr></table>
+<table align="center" border="0"><tr><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/e2d3b7b1-37b4-4b01-9233-26ba37c37364" alt="abt me" /><br><strong>she/her</strong> · 20 · <em>aro-pan</em><br>pt/eng/esp<br><strong>cos / oc / match</strong> · <ins>c+h</ins></td><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/30488091-76fa-486b-8e90-e47b23740be7" alt="dni/sfi" /><br><ins><strong>dni minors</strong></ins> · <strong>dni gooners</strong><br><em>basic dni</em><br>sfi if you're fine with <em>dark humor, irony and religious imagery</em></td></tr></table>
 <p align="center"><img width="780" src="https://github.com/user-attachments/assets/5411125a-1122-4033-afab-8075d1a159ae" alt="" /></p>
 
 <p align="center">
