@@ -11,9 +11,9 @@
 <p align="center"><img width="780" src="https://github.com/user-attachments/assets/5411125a-1122-4033-afab-8075d1a159ae" alt="" /></p>
 <p align="center">
   <sub>
-    <a href="https://rentry.co/sancty"><img height="20" src="https://github.com/user-attachments/assets/685fe083-9848-4b6a-b9d9-7d2c8426d9fb" alt="rentry" /></a> <img width="12" src="https://github.com/user-attachments/assets/a8f235e0-7cec-407d-8b80-9db447890c40" alt="" />
-    <a href="https://discord.com/users/1471042459470401536"><img height="20" src="https://github.com/user-attachments/assets/dcebd298-4f46-42e8-b1b4-e8ca65970867" alt="discord" /></a> <img width="12" src="https://github.com/user-attachments/assets/a8f235e0-7cec-407d-8b80-9db447890c40" alt="" />
-    <a href="https://instagram.com/sanctivices"><img height="20" src="https://github.com/user-attachments/assets/bfe25558-3db8-44e4-b310-629ac325fd12" alt="instagram" /></a>
+    <a href="https://rentry.co/sancty"><img height="20" src="https://github.com/user-attachments/assets/0a1ee19c-597c-4001-99c0-d908f9d89003" alt="rentry" /></a> <img width="12" src="https://github.com/user-attachments/assets/a8f235e0-7cec-407d-8b80-9db447890c40" alt="" />
+    <a href="https://discord.com/users/1471042459470401536"><img height="20" src="https://github.com/user-attachments/assets/03f44fca-b06e-40e6-a2d0-8df910391c3e" alt="discord" /></a> <img width="12" src="https://github.com/user-attachments/assets/a8f235e0-7cec-407d-8b80-9db447890c40" alt="" />
+    <a href="https://instagram.com/sanctivices"><img height="20" src="https://github.com/user-attachments/assets/49837ad6-d01d-4dcc-ac4c-9b1d396d0281" alt="instagram" /></a>
   </sub>
 </p>
 <table align="center"><tr><td align="center" valign="middle"><img width="260" src="https://github.com/user-attachments/assets/aea36dba-515e-4904-8c31-f90c646714b3" alt="" /></td><td align="center" valign="middle"><img height="22" src="https://github.com/user-attachments/assets/c103fa30-7ce0-4f75-abf5-72ccc74bb6cb" alt="my circle" /><br>b, g, c, t, c, g, g, l, g, n, k, s, r <img width="18" src="https://github.com/user-attachments/assets/8a087788-4a78-4c7b-8c9d-728141186526" alt="" /></td></tr></table>
