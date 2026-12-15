@@ -14,9 +14,9 @@
 
 <p align="center">
   <sub>
-    <a href="https://rentry.co/sancty"><img height="20" src="https://github.com/user-attachments/assets/19522e9b-22e2-4a2a-ae17-d8e9bf030c6a" alt="rentry" /></a> ·
-    <a href="https://discord.com/users/1471042459470401536"><img height="20" src="https://github.com/user-attachments/assets/aecea9ee-74e0-48d7-919f-2702341da9c2" alt="discord" /></a> ·
-    <a href="https://instagram.com/sanctivices"><img height="20" src="https://github.com/user-attachments/assets/40f5875b-3d17-4b10-89d1-043ddadd1d4c" alt="instagram" /></a>
+    <a href="https://rentry.co/sancty"><img height="16" src="https://github.com/user-attachments/assets/685fe083-9848-4b6a-b9d9-7d2c8426d9fb" alt="rentry" /></a> ·
+    <a href="https://discord.com/users/1471042459470401536"><img height="16" src="https://github.com/user-attachments/assets/dcebd298-4f46-42e8-b1b4-e8ca65970867" alt="discord" /></a> ·
+    <a href="https://instagram.com/sanctivices"><img height="16" src="https://github.com/user-attachments/assets/bfe25558-3db8-44e4-b310-629ac325fd12" alt="instagram" /></a>
   </sub>
 </p>
 
