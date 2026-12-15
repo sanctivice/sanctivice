@@ -4,7 +4,7 @@
   <img width="780" src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/7c6a45a8-1dc4-4fbd-93dc-34219426223e.gif" alt="vicesaint or sant" />
 </p>
 <p align="center">
-  <img width="420" src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/cde10e25-6ee3-4ed2-9072-70d78b79783a.png" alt="sant" />
+  <img width="100%" src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/962a19a4-eeac-409c-aa51-2bc8b2de7341.png" alt="1000031661" />
 
 <p align="center">
   <i>you become responsible, forever, for what you have tamed.</i><br>
