@@ -1,13 +1,14 @@
 <p align="center"><img width="780" src="https://github.com/user-attachments/assets/7947b52b-6b58-4a9d-a3ee-6d751fa3c404" alt="" /></p>
 <p align="center">
   <img width="780" src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/7c6a45a8-1dc4-4fbd-93dc-34219426223e.gif" alt="vicesaint or sant" />
+
 </p>
 <p align="center">
   <img width="100%" src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/962a19a4-eeac-409c-aa51-2bc8b2de7341.png" alt="1000031661" />
 <p align="center">
   <i>you become responsible, forever, for what you have tamed.</i><br>
   </p>
-<table align="center" border="0"><tr><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/e2d3b7b1-37b4-4b01-9233-26ba37c37364" alt="abt me" /><br><strong>she/her</strong> · 20 · <em>aro-pan</em><br>pt/eng/esp<br><strong>cos / oc / match</strong> · <ins>c+h</ins></td><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/30488091-76fa-486b-8e90-e47b23740be7" alt="dni/sfi" /><br><ins><strong>dni minors</strong></ins> · <strong>dni gooners</strong><br><em>basic dni</em><br>sfi if you're fine with <em>dark humor, irony and religious imagery</em></td></tr></table>
+<table align="center" border="0"><tr><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/e2d3b7b1-37b4-4b01-9233-26ba37c37364" alt="abt me" /><br><strong>she/her</strong> · 20 · <em>aro-pan</em><br>pt/eng/esp<br><strong>cos / oc / match</strong> · <ins>c+h</ins></td><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/30488091-76fa-486b-8e90-e47b23740be7" alt="dni/sfi" /><br><ins><strong>dni minors</strong></ins> · <strong>dni gooners</strong><br><em>basic dni</em><br>sfi if you're fine with <em>dark humor, irony and religious imagery</em></td><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/59941153-0df1-4372-becb-96ffe2e9f59b" alt="likes" /><br><strong>sacred and profane imagery</strong><br><em>morally grey characters</em><br>lace, wine, old churches<br>satire and <ins>flowers</ins></td></tr></table>
 <p align="center"><img width="780" src="https://github.com/user-attachments/assets/5411125a-1122-4033-afab-8075d1a159ae" alt="" /></p>
 <p align="center">
   <sub>
