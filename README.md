@@ -9,7 +9,7 @@
 <p align="center">
   <i>you become responsible, forever, for what you have tamed.</i><br>
   </p>
-<table align="center" border="0"><tr><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/ae11505d-2c27-4ccd-8159-2db2d2443394" alt="pronouns" /><br>she/her · 20 · aro-pan<br>pt/eng/esp<br>cos / oc / match · c+h</td><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/31f7f380-cc9c-4859-82f6-7e07b5b9a635" alt="dni/sfi" /><br>dni minors · dni gooners<br>basic dni<br>sfi if you're fine with dark humor, irony and religious imagery</td></tr></table>
+<table align="center" border="0"><tr><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/e2d3b7b1-37b4-4b01-9233-26ba37c37364" alt="abt me" /><br>she/her · 20 · aro-pan<br>pt/eng/esp<br>cos / oc / match · c+h</td><td valign="top" align="center"><img height="22" src="https://github.com/user-attachments/assets/31f7f380-cc9c-4859-82f6-7e07b5b9a635" alt="dni/sfi" /><br>dni minors · dni gooners<br>basic dni<br>sfi if you're fine with dark humor, irony and religious imagery</td></tr></table>
 <p align="center"><img width="780" src="https://github.com/user-attachments/assets/5411125a-1122-4033-afab-8075d1a159ae" alt="" /></p>
 
 <p align="center">
@@ -20,5 +20,5 @@
   </sub>
 </p>
 
-<table align="center"><tr><td align="center" valign="middle"><img width="260" src="https://github.com/user-attachments/assets/aea36dba-515e-4904-8c31-f90c646714b3" alt="" /></td><td align="center" valign="middle"><img height="22" src="https://github.com/user-attachments/assets/fc13e3cf-ba2d-410d-9131-4ef90b52244c" alt="my hb" /><br><i>my hb and hg</i><br>b, g, c, t, c, g, g, l, g, n, k, s, r 𖹭</td></tr></table>
+<table align="center"><tr><td align="center" valign="middle"><img width="260" src="https://github.com/user-attachments/assets/aea36dba-515e-4904-8c31-f90c646714b3" alt="" /></td><td align="center" valign="middle"><img height="22" src="https://github.com/user-attachments/assets/c103fa30-7ce0-4f75-abf5-72ccc74bb6cb" alt="my circle" /><br>b, g, c, t, c, g, g, l, g, n, k, s, r <img width="18" src="https://github.com/user-attachments/assets/8a087788-4a78-4c7b-8c9d-728141186526" alt="" /></td></tr></table>
 <p align="center"><img width="560" src="https://github.com/user-attachments/assets/9239ffb6-70c8-45e0-a7d0-11efdd60cd0a" alt="" /><br><img width="780" src="https://github.com/user-attachments/assets/7947b52b-6b58-4a9d-a3ee-6d751fa3c404" alt="" /></p>
