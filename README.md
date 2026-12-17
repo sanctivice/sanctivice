@@ -1,4 +1,4 @@
-<p align="center"><img width="780" src="https://github.com/user-attachments/assets/689858bf-9ae6-4353-9724-0783c09775a7" alt="" /></p>
+<p align="center"><img width="780" src="https://github.com/user-attachments/assets/0a01e22a-5941-4030-af65-1ebdb2b4eb84" alt="" /></p>
 <p align="center">
   <img width="780" src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/7c6a45a8-1dc4-4fbd-93dc-34219426223e.gif" alt="vicesaint or sant" />
 
@@ -17,5 +17,5 @@
     <a href="https://instagram.com/sanctivices"><img height="34" src="https://github.com/user-attachments/assets/d14c9caa-ebe2-4b3f-a2de-320006c695bf" alt="instagram" /></a>
 </p>
 <table align="center"><tr><td align="center" valign="middle"><img width="260" src="https://github.com/user-attachments/assets/aea36dba-515e-4904-8c31-f90c646714b3" alt="" /></td><td align="center" valign="middle"><img height="22" src="https://github.com/user-attachments/assets/c103fa30-7ce0-4f75-abf5-72ccc74bb6cb" alt="my circle" /><br>b, g, c, t, c, g, g, l, g, n, k, s, r <img width="18" src="https://github.com/user-attachments/assets/8a087788-4a78-4c7b-8c9d-728141186526" alt="" /></td></tr></table>
-<p align="center"><img width="560" src="https://github.com/user-attachments/assets/9239ffb6-70c8-45e0-a7d0-11efdd60cd0a" alt="" /><br><img width="780" src="https://github.com/user-attachments/assets/689858bf-9ae6-4353-9724-0783c09775a7" alt="" /></p>
+<p align="center"><img width="560" src="https://github.com/user-attachments/assets/9239ffb6-70c8-45e0-a7d0-11efdd60cd0a" alt="" /><br><img width="780" src="https://github.com/user-attachments/assets/0a01e22a-5941-4030-af65-1ebdb2b4eb84" alt="" /></p>
 
