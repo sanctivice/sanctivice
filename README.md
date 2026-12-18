@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0daf3e41-5f4b-401b-ae02-3ce4a51ad576" alt="coluninhas-quadradinhas-teste" width="780" />
+  <img src="https://github.com/user-attachments/assets/ee2ae368-438d-459f-ac9e-3de14aa69ddd" alt="coluninhas-onduladas-brancas" width="780" />
 </p>
 
 <p align="center">
