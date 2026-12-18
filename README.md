@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8c4b6e6f-76db-4be8-bc0a-c4759447fa7e" alt="specter-principal-grande" width="100%" />
+  <img src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/6b6e435e-f627-4992-b9f5-ecaaf2c3edf2.png" alt="1000032527" width="100%" />
 </p>
