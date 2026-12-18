@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ee2ae368-438d-459f-ac9e-3de14aa69ddd" alt="coluninhas-onduladas-brancas" width="780" />
+  <img src="https://github.com/user-attachments/assets/3de92e91-2966-47c9-b281-fb069cd54be9" alt="coluninhas-github-prontinhas" width="780" />
 </p>
 
 <p align="center">
