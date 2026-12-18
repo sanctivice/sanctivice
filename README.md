@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1d27df1a-061d-4869-958b-cb334cc7eb1a" alt="sant-sacred-branco" width="520" />
+  <img src="https://github.com/user-attachments/assets/1d27df1a-061d-4869-958b-cb334cc7eb1a" alt="sant-sacred-branco" width="340" />
 </p>
 
 <p align="center">
