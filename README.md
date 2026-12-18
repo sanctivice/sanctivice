@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/df1fa663-eece-4b3f-9450-41750f40342e" alt="renda-de-cabeca-pra-baixo" width="780" />
+  <img src="https://github.com/user-attachments/assets/6a001848-f036-4edc-b4e4-6d5f8e9a454b" alt="renda-pra-cima" width="780" />
 </p>
 
 <p align="center">
@@ -15,5 +15,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6a001848-f036-4edc-b4e4-6d5f8e9a454b" alt="renda-pra-cima" width="780" />
+  <img src="https://github.com/user-attachments/assets/df1fa663-eece-4b3f-9450-41750f40342e" alt="renda-de-cabeca-pra-baixo" width="780" />
 </p>
