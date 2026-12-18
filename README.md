@@ -10,12 +10,9 @@
   <img src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/6b6e435e-f627-4992-b9f5-ecaaf2c3edf2.png" alt="1000032527" width="100%" />
 </p>
 
-<table align="center">
-  <tr>
-    <td><blockquote>text text text text text text text</blockquote></td>
-    <td><blockquote>text text text text text text text</blockquote></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0daf3e41-5f4b-401b-ae02-3ce4a51ad576" alt="coluninhas-quadradinhas-teste" width="780" />
+</p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e9bb13d6-0861-41f0-bdc0-a2039db84d9d" alt="divider-ondinha-branca" width="780" />
