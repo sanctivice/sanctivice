@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9949e958-c645-49b4-910b-259d568f7f7f" alt="sant-angel-logo" width="560" />
+  <img src="https://github.com/user-attachments/assets/9949e958-c645-49b4-910b-259d568f7f7f" alt="sant-angel-logo" width="340" />
 </p>
 
 <p align="center">
