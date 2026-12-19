@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b0479bf5-f204-490a-a270-10c9b490a26d" alt="coluninhas-more-abt" width="780" />
-  <a href="https://rentry.co/sancty"><img src="https://github.com/user-attachments/assets/9ab412e4-81e4-462a-902f-e79feca51143" alt="rentry" height="30" /></a><sub><img src="https://cdn.discordapp.com/emojis/1454203512371155193.gif?size=128" alt="wing" width="26" /></sub><a href="https://discord.com/users/1471042459470401536"><img src="https://github.com/user-attachments/assets/58d0df62-af79-4870-ba1e-df3199bdeecf" alt="discord" height="30" /></a><sub><img src="https://cdn.discordapp.com/emojis/1454203512371155193.gif?size=128" alt="wing" width="26" /></sub><a href="https://instagram.com/sanctivices"><img src="https://github.com/user-attachments/assets/645412d0-d4a2-448d-89e0-5e05e9cb3d47" alt="instagram" height="30" /></a>
+  <a href="https://rentry.co/sancty"><img src="https://github.com/user-attachments/assets/9ab412e4-81e4-462a-902f-e79feca51143" alt="rentry" width="118" height="36" /></a><sub><img src="https://cdn.discordapp.com/emojis/1454203512371155193.gif?size=128" alt="wing" width="30" /></sub><a href="https://discord.com/users/1471042459470401536"><img src="https://github.com/user-attachments/assets/58d0df62-af79-4870-ba1e-df3199bdeecf" alt="discord" width="118" height="36" /></a><sub><img src="https://cdn.discordapp.com/emojis/1454203512371155193.gif?size=128" alt="wing" width="30" /></sub><a href="https://instagram.com/sanctivices"><img src="https://github.com/user-attachments/assets/645412d0-d4a2-448d-89e0-5e05e9cb3d47" alt="instagram" width="118" height="36" /></a>
 </p>
 
 <p align="center">
