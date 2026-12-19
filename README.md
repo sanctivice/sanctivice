@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6a001848-f036-4edc-b4e4-6d5f8e9a454b" alt="renda-pra-cima" width="780" />
+  <img src="https://github.com/user-attachments/assets/340a799d-8b22-4154-840f-80c1b681c68f" alt="renda-pra-cima" width="780" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9949e958-c645-49b4-910b-259d568f7f7f" alt="sant-angel-logo" width="340" />
+  <img src="https://github.com/user-attachments/assets/9949e958-c645-49b4-910b-259d568f7f7f" alt="sant-angel-logo" width="240" />
 </p>
 
 <p align="center">
@@ -33,3 +33,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0d8c5eb8-7b04-4c58-8a5f-1b1e9ba3d8de" alt="spotify-bar" width="780" />
 </p>
+
+
+
+<p align="center"><img src="https://github.com/user-attachments/assets/a8a77773-e8d3-496c-9c59-d7e78e116943" alt="renda-pra-baixo" width="780" /></p>
