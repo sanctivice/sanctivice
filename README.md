@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b0479bf5-f204-490a-a270-10c9b490a26d" alt="coluninhas-more-abt" width="780" />
-  <br><br><a href="https://rentry.co/sancty"><img src="https://github.com/user-attachments/assets/9ab412e4-81e4-462a-902f-e79feca51143" alt="rentry" height="27" align="middle" /></a><img src="https://github.com/user-attachments/assets/41dfa711-9bc2-448d-9d2f-88d248f538a3" alt="wing" height="20" align="middle" /><a href="https://discord.com/users/1471042459470401536"><img src="https://github.com/user-attachments/assets/58d0df62-af79-4870-ba1e-df3199bdeecf" alt="discord" height="27" align="middle" /></a><img src="https://github.com/user-attachments/assets/41dfa711-9bc2-448d-9d2f-88d248f538a3" alt="wing" height="20" align="middle" /><a href="https://instagram.com/sanctivices"><img src="https://github.com/user-attachments/assets/645412d0-d4a2-448d-89e0-5e05e9cb3d47" alt="instagram" height="27" align="middle" /></a><br><br>
+  <br><br><a href="https://rentry.co/sancty"><img src="https://github.com/user-attachments/assets/9ab412e4-81e4-462a-902f-e79feca51143" alt="rentry" height="27" align="middle" /></a><img src="https://github.com/user-attachments/assets/f1ca90f3-8caa-421a-be20-1e68d18e538d" alt="wing" height="20" align="middle" /><a href="https://discord.com/users/1471042459470401536"><img src="https://github.com/user-attachments/assets/58d0df62-af79-4870-ba1e-df3199bdeecf" alt="discord" height="27" align="middle" /></a><img src="https://github.com/user-attachments/assets/f1ca90f3-8caa-421a-be20-1e68d18e538d" alt="wing" height="20" align="middle" /><a href="https://instagram.com/sanctivices"><img src="https://github.com/user-attachments/assets/645412d0-d4a2-448d-89e0-5e05e9cb3d47" alt="instagram" height="27" align="middle" /></a><br><br>
 </p>
 
  
@@ -24,4 +24,5 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e2caeab3-0466-487e-b166-bd5adfde66f6" alt="renda-pra-cima" width="780" />
 </p>
+ 
  
