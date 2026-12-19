@@ -18,10 +18,10 @@
   <img src="https://github.com/user-attachments/assets/e9bb13d6-0861-41f0-bdc0-a2039db84d9d" alt="divider-gothic" width="780" />
 </p>
 
-<div align="center"><font size="1"><img src="https://github.com/user-attachments/assets/f361dd09-e07f-493b-9da6-5965c329f476" alt="titulo-my-circle-branco" width="50%" align="top" /><img src="https://placehold.co/600x160/ffffff/ffffff.png" alt="" width="50%" align="top" /></font></div>
+<div align="center"><font size="1"><img src="https://github.com/user-attachments/assets/926ea569-8f8a-4187-ba8c-477313434500" alt="titulo-my-circle-quadrado" width="50%" align="top" /><img src="https://placehold.co/600x160/ffffff/ffffff.png" alt="" width="50%" align="top" /></font></div>
 <table align="center" width="100%" cellpadding="0" cellspacing="0">
   <tr>
-    <td width="50%" align="center" valign="top"><p align="center"><strong><ins>B</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>C</ins>&nbsp;&nbsp;<ins>T</ins><br /><br /><ins>C</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>L</ins><br /><br /><ins>G</ins>&nbsp;&nbsp;<ins>N</ins>&nbsp;&nbsp;<ins>K</ins>&nbsp;&nbsp;<ins>S</ins>&nbsp;&nbsp;<ins>R</ins></strong></p></td>
+    <td width="50%" align="center" valign="top"><table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center"><p align="center"><strong><ins>B</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>C</ins>&nbsp;&nbsp;<ins>T</ins></strong></p></td></tr><tr><td align="center"><p align="center"><strong><ins>C</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>L</ins></strong></p></td></tr><tr><td align="center"><p align="center"><strong><ins>G</ins>&nbsp;&nbsp;<ins>N</ins>&nbsp;&nbsp;<ins>K</ins>&nbsp;&nbsp;<ins>S</ins>&nbsp;&nbsp;<ins>R</ins></strong></p></td></tr></table></td>
     <td width="50%" align="center" valign="top"><br /><img src="https://i.supaimg.com/6e270ff5-63a1-4ac0-8bc1-550d3526f5a8/87b2cfc2-4631-44e3-91a6-3efe981633af.png" alt="1000032752" width="260" /></td>
   </tr>
 </table>
