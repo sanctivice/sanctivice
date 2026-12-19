@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <img src="https://github.com/user-attachments/assets/e9bb13d6-0861-41f0-bdc0-a2039db84d9d" alt="divider-gothic" width="780" />
+</p>
+
+<p align="center">
   <img src="https://github.com/user-attachments/assets/3de92e91-2966-47c9-b281-fb069cd54be9" alt="coluninhas-github-prontinhas" width="780" />
 </p>
 
@@ -18,7 +22,7 @@
   <img src="https://github.com/user-attachments/assets/e9bb13d6-0861-41f0-bdc0-a2039db84d9d" alt="divider-gothic" width="780" />
 </p>
 
-<div align="center"><font size="1"><img src="https://github.com/user-attachments/assets/926ea569-8f8a-4187-ba8c-477313434500" alt="titulo-my-circle-quadrado" width="50%" align="top" /><img src="https://placehold.co/600x160/ffffff/ffffff.png" alt="" width="50%" align="top" /></font></div>
+<div align="center"><font size="1"><img src="https://github.com/user-attachments/assets/926ea569-8f8a-4187-ba8c-477313434500" alt="titulo-my-circle-quadrado" width="49.8%" align="top" /><img src="https://placehold.co/5x166/8b949e/8b949e.png" alt="" width="0.4%" align="top" /><img src="https://placehold.co/600x160/ffffff/ffffff.png" alt="" width="49.8%" align="top" /></font></div>
 <table align="center" width="100%" cellpadding="0" cellspacing="0">
   <tr>
     <td width="50%" align="center" valign="top"><table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center"><p align="center"><strong><ins>B</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>C</ins>&nbsp;&nbsp;<ins>T</ins></strong></p></td></tr><tr><td align="center"><p align="center"><strong><ins>C</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>G</ins>&nbsp;&nbsp;<ins>L</ins></strong></p></td></tr><tr><td align="center"><p align="center"><strong><ins>G</ins>&nbsp;&nbsp;<ins>N</ins>&nbsp;&nbsp;<ins>K</ins>&nbsp;&nbsp;<ins>S</ins>&nbsp;&nbsp;<ins>R</ins></strong></p></td></tr></table></td>
